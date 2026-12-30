@@ -1,6 +1,6 @@
 # University Problems
 
-A structured collection of my college lab assignments and coursework problems (B.Tech CSE, MCKVIE), organized by course folder. Each problem is stored in its own file along with the problem statement and solution.
+A structured collection of my college lab assignments and coursework problems organized by course folder. Each problem is stored in its own file along with the problem statement and solution.
 
 ## Repository Structure
 
